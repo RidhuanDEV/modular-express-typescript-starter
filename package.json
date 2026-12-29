@@ -30,7 +30,7 @@
   "type": "module",
   "dependencies": {
     "bcrypt": "^6.0.0",
-    "bullmq": "^5.70.4",
+    "bullmq": "^6.9.4",
     "cors": "^2.8.6",
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
@@ -38,13 +38,13 @@
     "helmet": "^8.1.0",
     "ioredis": "^5.10.0",
     "jsonwebtoken": "^9.0.3",
-    "mysql2": "^3.23.1",
+    "mysql2": "^3.25.0",
     "pino": "^10.3.1",
     "rate-limit-redis": "^5.0.0",
     "sequelize": "^6.37.8",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^5.0.1",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/bcrypt": "^6.0.0",
